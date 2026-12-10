@@ -615,6 +615,20 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://aze-ai.az/layihe/xalca-yuma-sifarisleri"/>
   </url>
   <url>
+    <loc>https://aze-ai.az/layihe/pensiya-kalkulyatoru</loc>
+    <lastmod>2026-12-10</lastmod>
+    <xhtml:link rel="alternate" hreflang="az" href="https://aze-ai.az/layihe/pensiya-kalkulyatoru"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://aze-ai.az/en/projects/pension-calculator"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://aze-ai.az/layihe/pensiya-kalkulyatoru"/>
+  </url>
+  <url>
+    <loc>https://aze-ai.az/en/projects/pension-calculator</loc>
+    <lastmod>2026-12-10</lastmod>
+    <xhtml:link rel="alternate" hreflang="az" href="https://aze-ai.az/layihe/pensiya-kalkulyatoru"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://aze-ai.az/en/projects/pension-calculator"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://aze-ai.az/layihe/pensiya-kalkulyatoru"/>
+  </url>
+  <url>
     <loc>https://aze-ai.az/layihe/aba-terapiya</loc>
     <lastmod>2026-10-27</lastmod>
     <xhtml:link rel="alternate" hreflang="az" href="https://aze-ai.az/layihe/aba-terapiya"/>
