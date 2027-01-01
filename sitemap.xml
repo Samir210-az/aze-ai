@@ -38,7 +38,7 @@
   </url>
   <url>
     <loc>https://aze-ai.az/biznes</loc>
-    <lastmod>2026-10-26</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <xhtml:link rel="alternate" hreflang="az" href="https://aze-ai.az/biznes"/>
     <xhtml:link rel="alternate" hreflang="ru" href="https://aze-ai.az/ru/biznes"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://aze-ai.az/en/biznes"/>
@@ -47,7 +47,7 @@
   </url>
   <url>
     <loc>https://aze-ai.az/ru/biznes</loc>
-    <lastmod>2026-10-26</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <xhtml:link rel="alternate" hreflang="az" href="https://aze-ai.az/biznes"/>
     <xhtml:link rel="alternate" hreflang="ru" href="https://aze-ai.az/ru/biznes"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://aze-ai.az/en/biznes"/>
@@ -56,7 +56,7 @@
   </url>
   <url>
     <loc>https://aze-ai.az/en/biznes</loc>
-    <lastmod>2026-10-26</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <xhtml:link rel="alternate" hreflang="az" href="https://aze-ai.az/biznes"/>
     <xhtml:link rel="alternate" hreflang="ru" href="https://aze-ai.az/ru/biznes"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://aze-ai.az/en/biznes"/>
@@ -65,7 +65,7 @@
   </url>
   <url>
     <loc>https://aze-ai.az/tr/biznes</loc>
-    <lastmod>2026-10-26</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <xhtml:link rel="alternate" hreflang="az" href="https://aze-ai.az/biznes"/>
     <xhtml:link rel="alternate" hreflang="ru" href="https://aze-ai.az/ru/biznes"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://aze-ai.az/en/biznes"/>
@@ -613,6 +613,20 @@
     <xhtml:link rel="alternate" hreflang="az" href="https://aze-ai.az/layihe/xalca-yuma-sifarisleri"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://aze-ai.az/en/projects/carpet-washing-orders"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://aze-ai.az/layihe/xalca-yuma-sifarisleri"/>
+  </url>
+  <url>
+    <loc>https://aze-ai.az/layihe/baku-streets</loc>
+    <lastmod>2027-01-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="az" href="https://aze-ai.az/layihe/baku-streets"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://aze-ai.az/en/projects/baku-streets"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://aze-ai.az/layihe/baku-streets"/>
+  </url>
+  <url>
+    <loc>https://aze-ai.az/en/projects/baku-streets</loc>
+    <lastmod>2027-01-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="az" href="https://aze-ai.az/layihe/baku-streets"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://aze-ai.az/en/projects/baku-streets"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://aze-ai.az/layihe/baku-streets"/>
   </url>
   <url>
     <loc>https://aze-ai.az/layihe/pensiya-kalkulyatoru</loc>
